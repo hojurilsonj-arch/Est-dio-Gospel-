@@ -1,0 +1,11 @@
+{
+  "name": "Estúdio Gospel",
+  "description": "Crie ensaios e gravações musicais realistas. Transforme sons da boca em arranjos gospel e instrumentais profissionais através de instruções de IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Music Generation",
+    "Voice-to-Instrument Transformation"
+  ]
+}
